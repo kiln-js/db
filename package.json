@@ -1,24 +1,30 @@
 {
-    "name": "@kiln-js/db",
-    "version": "0.4.4",
-    "type": "module",
-    "files": [
-        "dist"
-    ],
-    "exports": {
-        ".": {
-            "types": "./dist/index.d.ts",
-            "import": "./dist/index.js"
-        }
-    },
-    "scripts": {
-        "build": "bun build ./src/index.ts --outdir ./dist --target bun && tsc -p tsconfig.json --emitDeclarationOnly",
-        "test": "bun test",
-        "typecheck": "tsc -p tsconfig.json --noEmit"
-    },
-    "repository": "github:kiln-js/db",
-    "homepage": "https://kiln-js.vercel.app",
-    "dependencies": {
-        "@kiln-js/core": "*"
-    }
+    "name":  "@kiln-js/db",
+    "version":  "0.4.4",
+    "type":  "module",
+    "files":  [
+                  "dist"
+              ],
+    "exports":  {
+                    ".":  {
+                              "types":  "./dist/index.d.ts",
+                              "import":  "./dist/index.js"
+                          }
+                },
+    "scripts":  {
+                    "build":  "bun build ./src/index.ts --outdir ./dist --target bun \u0026\u0026 tsc -p tsconfig.json --emitDeclarationOnly",
+                    "test":  "bun test",
+                    "typecheck":  "tsc -p tsconfig.json --noEmit"
+                },
+    "dependencies":  {
+                         "@kiln-js/core":  "^0.4.4"
+                     },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/kiln-js/db.git"
+                   },
+    "homepage":  "https://github.com/kiln-js/db#readme",
+    "bugs":  {
+                 "url":  "https://github.com/kiln-js/db/issues"
+             }
 }
